@@ -1,0 +1,53 @@
+
+.api-title {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+.item-total-main-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.container-heading {
+    color: #FF1D58;
+    font-size: 18px;
+    font-weight: 600;
+    font-style: oblique;
+}
+
+.para-element {
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.error-styling {
+    color: red;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.main-sub-container {
+    width: 300px;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    cursor: pointer;
+    
+}
+
+.main-sub-container:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}

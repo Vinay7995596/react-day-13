@@ -1,0 +1,6 @@
+.main-container {
+background-image: linear-gradient(to bottom right, #72FFB6, #10D164);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
